@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+> **No longer maintained.** I no longer use Pi Subagent and have no plans to release updates or fix bugs. Feel free to fork the project.
+
 Give Pi reusable specialists for code review, research, and other focused tasks. Each specialist runs in its own Herdr tab and reports back to your main conversation, without inheriting its chat history.
 
 A **profile** defines a specialist's instructions, tools, and optional skills or model. You can invoke it yourself or let your main Pi delegate work to it.
